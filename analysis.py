@@ -49,7 +49,7 @@ fig.suptitle("The best protein value isn't the best rated", x=0.02, ha="left", f
 fig.text(0.02, 0.02, "* Only 4 reviews. Ratings come from each shop's own website, so compare with care.",
          fontsize=9.5, color=MUTED)
 fig.tight_layout(rect=(0, 0.05, 1, 0.98))
-fig.savefig(HERE / "charts" / "value_vs_rating.png", facecolor="white")
+fig.savefig(HERE /  "value_vs_rating.png", facecolor="white")
 
 # 3. Chart: what multi-buy offers do to protein value
 fig, ax = plt.subplots(figsize=(9, 5.8), dpi=150)
@@ -79,4 +79,4 @@ ax.spines[:].set_visible(False)
 ax.legend(frameon=False, loc="lower right", fontsize=10)
 fig.suptitle("Offers put Tesco ahead on two of the three meals", x=0.02, ha="left", fontsize=15, fontweight="bold")
 fig.tight_layout(rect=(0, 0, 1, 0.98))
-fig.savefig(HERE / "charts" / "offers.png", facecolor="white")
+fig.savefig(HERE /  "offers.png", facecolor="white")
