@@ -62,4 +62,4 @@ I used AI to help collect the data, write the code and draft this page.
 
 ## Contact
 
-Shreya Salian | [LinkedIn](https://www.linkedin.com/in/shreyasalian-713653102)
+Shreya Salian | (https://www.linkedin.com/in/shreyasalian-713653102)
