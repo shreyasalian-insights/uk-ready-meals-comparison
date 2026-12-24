@@ -4,7 +4,7 @@ I compared three own-brand chilled ready meals at three UK shops on price, prote
 
 **Short answer:** M&S costs the most but gives the most protein per £1 on two of the three meals. Sainsbury's has the best customer ratings on all three. No meal here has both the best value and the best rating.
 
-![Protein value against customer rating](charts/value_vs_rating.png)
+![Protein value against customer rating](value_vs_rating.png)
 
 ## What I compared
 
@@ -28,7 +28,7 @@ Chicken tikka masala with rice, beef lasagne and cottage pie. All are 400g packs
 - **M&S puts more chicken in its tikka masala:** 28%, compared with 18% at Tesco and Sainsbury's.
 - **M&S's lasagne is the richest.** It has the most saturates (14.8g) and salt (2.6g) of the three.
 
-![Protein per £1 with and without offers](charts/offers.png)
+![Protein per £1 with and without offers](offers.png)
 
 ## My view as a chef
 
@@ -62,4 +62,4 @@ I used AI to help write the code and draft this page.
 
 ## Contact
 
-Shreya Salian | (https://www.linkedin.com/in/shreyasalian-713653102)
+Shreya Salian | [LinkedIn](https://www.linkedin.com/in/shreyasalian-713653102)
