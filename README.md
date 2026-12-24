@@ -58,7 +58,7 @@ These comments come from the ingredient lists and public reviews. I have not tas
 - `analysis.py`: calculates protein per £1 and draws the charts
 - `charts/`: the finished charts
 
-I used AI to help collect the data, write the code and draft this page.
+I used AI to help write the code and draft this page.
 
 ## Contact
 
