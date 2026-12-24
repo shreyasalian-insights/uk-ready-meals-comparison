@@ -1,0 +1,10 @@
+shop,meal,price_gbp,offer_price_each_gbp,offer,protein_g,calories_kcal,fibre_g,saturates_g,salt_g,meat_pct,rating,reviews,source
+M&S (via Ocado),Chicken tikka masala,4.35,,,33.2,636,2.4,8.0,1.80,28,3.3,4,https://www.ocado.com/products/m-s-chicken-tikka-masala-with-basmati-rice/513965011
+Tesco,Chicken tikka masala,3.85,2.667,3 for £8 (Clubcard),24.8,540,3.3,8.2,1.59,18,3.8,160,https://www.tesco.com/groceries/en-GB/products/310147600
+Sainsbury's,Chicken tikka masala,3.95,,,23.3,515,4.9,5.7,1.87,18,4.3,380,https://www.sainsburys.co.uk/groceries/product/sainsburys-indian-chicken-tikka-masala-with-pilau-rice-ready-meal-for-1-400g
+M&S (via Ocado),Beef lasagne,4.20,3.333,3 for £10,30.4,644,3.6,14.8,2.60,25,3.4,58,https://www.ocado.com/products/m-s-beef-lasagne-serves-1/514496011
+Tesco,Beef lasagne,3.85,2.667,3 for £8 (Clubcard),35.9,575,6.4,11.9,2.20,25,3.3,136,https://www.tesco.com/groceries/en-GB/products/310130809
+Sainsbury's,Beef lasagne,3.95,3.00,2 for £6 (Nectar),26.3,474,4.4,10.1,1.79,20,4.1,310,https://www.sainsburys.co.uk/groceries/product/sainsburys-beef-lasagne-400g-serves-1-
+M&S (via Ocado),Cottage pie,4.20,3.667,3 for £11,29.6,456,4.4,9.2,2.92,17,3.2,60,https://www.ocado.com/products/m-s-cottage-pie/516671011
+Tesco,Cottage pie,3.85,2.667,3 for £8 (Clubcard),16.1,357,5.3,4.6,1.41,22,3.5,161,https://www.tesco.com/groceries/en-GB/products/310103641
+Sainsbury's,Cottage pie,3.95,3.00,2 for £6 (Nectar),19.3,357,5.0,5.9,1.17,20,4.6,61,https://www.sainsburys.co.uk/groceries/product/sainsburys-cottage-pie-400g-serves-1
